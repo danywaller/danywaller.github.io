@@ -40,6 +40,8 @@ jobs:
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
+        env:
+          NODE_OPTIONS: --disable-warning=DEP0040
         with:
           path: _site
 
