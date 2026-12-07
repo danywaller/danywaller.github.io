@@ -9,7 +9,7 @@
 
 The map reads `education` and `work` entries with a nonempty `address`. Entries sharing an identical address are grouped into one blue marker. Field work sites are a separate list in the map page and use purple markers.
 
-The basemap uses standard OpenStreetMap tiles and requires no API key. Its tile URL, maximum zoom, and visible attribution are configured in `_pages/careermap-map.html`.
+The basemap uses public-domain Natural Earth 1:110m country boundaries from the natural-earth-vector dataset. Jekyll embeds the geometry from `_data/career_countries.json` in the map page.
 
 ## Add or edit a work or education location
 

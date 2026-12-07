@@ -50,6 +50,7 @@ sitemap: false
       #map {
         flex: 1;
         min-height: 640px;
+        background: #d7e9ef;
       }
 
       .leaflet-popup-content {
@@ -140,6 +141,8 @@ sitemap: false
 
       const mapStatus = document.getElementById("map-status");
       const map = L.map("map", {
+        minZoom: 1,
+        maxZoom: 19,
         scrollWheelZoom: false,
         dragging: false,
         touchZoom: false,
@@ -148,9 +151,12 @@ sitemap: false
         keyboard: false
       }).setView([20, 0], 2);
 
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      L.geoJSON({{ site.data.career_countries | jsonify }}, {
+        attribution: 'Map data: <a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+        style: { color: "#90988a", weight: 1, fillColor: "#e5e9db", fillOpacity: 1 },
+        onEachFeature(feature, layer) {
+          layer.bindTooltip(feature.properties.name, { sticky: true });
+        }
       }).addTo(map);
 
       const markerLayer = L.featureGroup().addTo(map);

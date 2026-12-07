@@ -1,0 +1,12 @@
+---
+layout: archive
+title: "The Gods Speak in the First Person"
+permalink: /poems/the-gods-speak-in-the-first-person/
+author_profile: true
+poem_collection: "The Gods Speak in the First Person"
+---
+
+{% assign collection_poems = site.poems | where: "poem_collection", page.poem_collection %}
+{% for post in collection_poems reversed %}
+  {% include archive-single-poem.html %}
+{% endfor %}
