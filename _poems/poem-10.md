@@ -3,7 +3,7 @@ title: "The Gods Speak in the First Person: Apollo of Delphi"
 collection: poems
 type: unpublished
 poem_collection: "The Gods Speak in the First Person"
-permalink: /poems/gods-in-first-person/apollo/
+permalink: /poems/the-gods-speak-in-first-person/apollo/
 date: 2026-12-07 19:24:48 +0200
 ---
 

@@ -3,7 +3,7 @@ title: "The Gods Speak in the First Person: Cassandra"
 collection: poems
 type: unpublished
 poem_collection: "The Gods Speak in the First Person"
-permalink: /poems/gods-in-first-person/cassandra/
+permalink: /poems/the-gods-speak-in-first-person/cassandra/
 date: 2026-12-07 19:21:07 +0200
 ---
 

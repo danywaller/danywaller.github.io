@@ -3,7 +3,7 @@ title: "The Gods Speak in the First Person: Pythia"
 collection: poems
 type: unpublished
 poem_collection: "The Gods Speak in the First Person"
-permalink: /poems/gods-in-first-person/pythia/
+permalink: /poems/the-gods-speak-in-first-person/pythia/
 date: 2026-12-07 19:23:12 +0200
 ---
 
