@@ -1,8 +1,37 @@
 ---
 title: "Electromagnetic Field Analysis and Modeling"
-excerpt: "I am developing a Fortran and Python toolkit for equivalent source modeling and potential field visualization at planetary surfaces. <br><img src='/images/Golitsyn_context.png'>"
+excerpt: "I develop GravMagSphere to model planetary gravity and magnetic fields, estimate magnetic source properties from orbital observations, and map the field from spacecraft altitude to the surface.<br><img src='/images/reiner_gamma_maps.png' alt='Modeled magnetic field at Reiner Gamma at 18.7 km altitude and at the lunar surface.'>"
 collection: portfolio
 ---
+<h2>GravMagSphere</h2>
+<p>
+    I am developing <a href="https://github.com/lunarswirls/GravMagSphere">GravMagSphere</a> to investigate how the geometry, density and magnetization of subsurface bodies influence the gravity and magnetic fields measured by spacecraft. GravMagSphere is based on Dr. Dhananjay Ravat’s <code>moonsphere</code> program and consists of a set of Fortran solvers with a Python interface, <code>gravmagpy</code>.
+</p>
+
+<h3>Forward Modeling on a Sphere</h3>
+<p>
+    GravMagSphere represent subsurface structures as blocks, polygonal bodies or layers on a sphere with a specified planetary radius. For a given geometry, it can vary density to predict gravity anomalies or magnetization to predict magnetic anomalies. GravMagSphere supports direct summation, Gauss–Legendre volume integration and spherical harmonic expansion.
+</p>
+
+<h3>Magnetic Inversion and Field Mapping</h3>
+<p>
+    GravMagSphere calculates the magnetic field at each spacecraft position, accounting for variations in altitude along the orbit. It can fit the geometry and magnetization of individual bodies or estimate the magnetic moments of equivalent dipoles on a fixed grid. The equivalent dipoles let me map the field at different altitudes without assuming a unique geometry for the magnetized rock.
+</p>
+<p>
+    At Reiner Gamma, I fitted equivalent dipoles to <i>Lunar Prospector</i> magnetic field vectors and their along-track differences. Then the model was evaluated at 18.7 km altitude and at the lunar surface. The two magnetic maxima become more localized toward the surface, where their amplitudes depend strongly on the assumed dipole depth and spatial smoothing.
+</p>
+<figure>
+    <a href="/images/reiner_gamma_maps.png">
+        <img src="/images/reiner_gamma_maps.png" alt="The strongest field lies near 302°E, 7°N, with a weaker maximum to the northeast. Both features become more localized toward the surface."/>
+    </a>
+    <figcaption>
+        GravMagSphere model of Reiner Gamma at 18.7 km altitude (top) and at the lunar surface (bottom). Columns show the radial, southward and eastward components and the field magnitude. I applied a Gaussian filter (σ = 3 km) to each component before calculating the magnitude. Color scales differ between panels.
+    </figcaption>
+</figure>
+<p>
+    <a href="/images/reiner_gamma_full_50nt_3d.html">Explore the 50 nT surface in 3D</a>. The colors show the highest altitude at which the modeled field reaches 50 nT at each location above the swirl. The underlying image is a Lunar Reconnaissance Orbiter Wide Angle Camera mosaic.
+</p>
+
 <p>
     <!-- 	A <br> tag puts in a break so that the text that follows it displays on
         the next line.
@@ -13,26 +42,10 @@ collection: portfolio
     <br> I was previously the instrument scientist of the two magnetometer instrument suites on <i>Lunar Vertex</i>, doing sensor characterization and calibration for the assembly and delivery of the Vector Magnetometer suites (VMx) and implementing the novel <a href="https://github.com/lunarswirls/MAGNET">gradiometry algorithm</a> to be used to analyze noise sources during the mission.
     <br> I developed an empirical miniature magnetosphere model as part of my master's thesis to investigate variable solar wind conditions that may occur over the course of the mission and compression effects that may be observed by the VMx suites on the lander and rover.
 </p>
- <video width="512" height="288" autoplay loop>
+<img src="/images/VMx_gradiometry_LPSC2025.jpg" alt="Planned Lunar Vertex landing site on a map of modeled surface field strength at Reiner Gamma."/>
+<video width="512" height="288" autoplay loop>
     <source src="/images/reiner_gamma_minimag_boundary_15nT_v2.mp4" type="video/mp4">
 </video>
-
-<p>
-    <br>
-    <h2>GravMagSphere and GravMagPy</h2>
-    <h3>Equivalent Source Modeling</h3>
-    <br>I am actively developing a <a href="https://github.com/lunarswirls/gravmagpy">Fortran program</a> for gravity and magnetic field equivalent source modeling. <code>GravMagSphere</code> is a derivative of Dr. Dhananjay Ravat's <code>moonsphere</code> model, a potential field forward modeling program that takes a prescribed body geometry and physical properties as input and computes the resulting gravity or magnetic field on an observation grid. I rewrote <code>moonsphere</code> into modern, modular Fortran with allocatable arrays, simpler lon-lat polygon handling, and updated field kernels.
-    <br><code>GravMagSphere</code> provides a direct solver where the field is computed in physical space by numerically summing contributions from source elements at each observation point, and a spectral least-squares spherical-harmonic solver where the source response is represented with spherical-harmonic coefficients and the field is reconstructed from that harmonic expansion.
-    <br>I am currently working on a solution optimization routine in <code>GravMagSphere</code> that will allow for coupled gravity and magnetic field inversions from orbital data, to solve for subsurface geometry of geologic features such as the magnetic anomaly associated with Reiner Gamma.
-</p>
-<img src="/images/VMx_gradiometry_LPSC2025.jpg" alt=""/>
-
-<p>
-    <br>
-    <h3>Potential Field Analysis and Visualization</h3>
-    <br>As part of <code>GravMagSphere</code>, I have been developing a <a href="https://github.com/lunarswirls/gravmagpy">Python toolkit</a> for gravity and magnetic field visualization and analysis at planetary surfaces, which integrates with other equivalent source solvers to model subsurface sources such as the magnetic anomaly associated with Golitsyn crater (seen below).
-</p>
-<img src="/images/Golitsyn_context.png" alt=""/>
 
 <p>
     <br>
