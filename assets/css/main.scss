@@ -126,3 +126,38 @@
   margin-top: 3em;
   margin-bottom: 1em;
 }
+
+#gravmagsphere,
+#equivalent-spheres {
+  scroll-margin-top: $masthead-height;
+}
+
+.gravmag-intro {
+  display: grid;
+  align-items: center;
+  gap: 1em;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16em), 1fr));
+
+  figure {
+    max-width: 22em;
+    margin: 0 auto;
+  }
+}
+
+.gravmag-readings thead {
+  background: transparent;
+  border-bottom-width: 2px;
+}
+
+.sphere-derivation {
+  mjx-container[display="true"] {
+    overflow-x: auto;
+    padding: 0.3em 0;
+  }
+
+  @media (max-width: 480px) {
+    mjx-container[display="true"] {
+      font-size: 95% !important;
+    }
+  }
+}

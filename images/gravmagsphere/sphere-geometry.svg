@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 314" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#192d43">
+  <title>Geometry of a spherical shell and an exterior observation point</title>
+  <desc>A source at Q is a distance s from the center O of a sphere with radius R. An observer at P is a distance r from O and D from Q. The angle between OQ and OP is alpha. The magnetization points up everywhere.</desc>
+  <defs>
+    <g id="moment" fill="#00766c">
+      <path d="M0 13V-9" stroke="#00766c" stroke-width="2.5"/>
+      <path d="M0-15L-5-5H5Z"/>
+    </g>
+  </defs>
+  <rect width="520" height="314" fill="white"/>
+  <circle cx="140" cy="175" r="105" fill="#edf3fb" stroke="#2057a5" stroke-width="2"/>
+  <circle cx="140" cy="175" r="72" fill="none" stroke="#89c8c0" stroke-width="7"/>
+  <use href="#moment" x="76" y="146"/>
+  <use href="#moment" x="127" y="116"/>
+  <use href="#moment" x="104" y="174"/>
+  <use href="#moment" x="166" y="220"/>
+  <use href="#moment" x="216" y="194"/>
+  <use href="#moment" x="318" y="235"/>
+  <text x="332" y="232" fill="#00766c">Uniform</text>
+  <text x="332" y="254" fill="#00766c">magnetization</text>
+  <g fill="none" stroke-width="2">
+    <path d="M65.754 249.246L140 175" stroke="#2057a5"/>
+    <path d="M176 112.646L140 175L460 55" stroke="#192d43"/>
+    <path d="M176 112.646L460 55" stroke="#bd470f"/>
+    <path d="M157 145.555A34 34 0 0 1 171.835 163.062" stroke="#192d43" stroke-width="1.5"/>
+    <path d="M36 40H76L100 115" stroke="#00766c" stroke-width="1.5"/>
+  </g>
+  <text x="26" y="32" fill="#00766c">Thin shell</text>
+  <g font-family="Georgia, serif" font-style="italic" font-size="22">
+    <text x="80" y="212" fill="#2057a5">R</text>
+    <text x="141" y="141">s</text>
+    <text x="177" y="148">α</text>
+    <text x="329" y="128">r</text>
+    <text x="311" y="74" fill="#bd470f">D</text>
+    <text x="130" y="198">O</text>
+    <text x="166" y="97">Q</text>
+    <text x="472" y="61">P</text>
+  </g>
+  <circle cx="140" cy="175" r="4"/>
+  <circle cx="176" cy="112.646" r="4" fill="#00766c"/>
+  <circle cx="460" cy="55" r="4.5" fill="#bd470f"/>
+</svg>

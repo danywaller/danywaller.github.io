@@ -1,0 +1,117 @@
+---
+title: "The Field of a Uniformly Magnetized Sphere"
+permalink: /portfolio/portfolio-1/magnetic-inversion/uniformly-magnetized-sphere/
+excerpt: "Why a uniformly magnetized sphere produces exactly the field of a point dipole at every exterior point, and what this means for magnetic inversion."
+---
+<p class="small"><a href="/portfolio/portfolio-1/magnetic-inversion/#equivalent-spheres">Back to Magnetic Inversion and Field Mapping</a></p>
+
+<div class="sphere-derivation">
+<p>A spacecraft flying over a magnetized sphere is closer to the top of the sphere than to the bottom. Why can we calculate the field as if all the magnetization were concentrated at the center? We can see how the distances balance by adding the contributions from one thin spherical shell at a time.</p>
+
+<h2>1. Describe the source and the observer</h2>
+<p>Consider a sphere of radius \(R\) centered at \(O\). We prescribe a constant magnetization vector \(\mathbf M\) throughout the sphere. Its magnitude and direction are the same everywhere. We calculate only the static field of this body and take the surrounding medium to have permeability \(\mu_0\).</p>
+
+<figure>
+    <img src="/images/gravmagsphere/sphere-geometry.svg" alt="A shell of radius s passes through source point Q. The observer P is a distance r from the center O. The angle between OQ and OP is alpha, and QP has length D.">
+    <figcaption>Cross section through the sphere. The green arrows show the magnetization. At a fixed shell radius, the distance from a source point to the observer depends on the angle α.</figcaption>
+</figure>
+
+<p>Let \(\mathbf r\) point from the center to the observer \(P\), and \(\mathbf s\) from the center to a source point \(Q\). Their lengths are \(r\) and \(s\). We work outside the sphere, so \(r > R\). The law of cosines gives the distance \(D\) between \(Q\) and \(P\).</p>
+\[
+D^2 = r^2+s^2-2rs\cos\alpha
+\]
+
+<h2>2. Add the magnetic potentials</h2>
+<p>Magnetization is magnetic moment per unit volume. A small volume \(\mathrm dV\) therefore has dipole moment \(\mathrm d\mathbf m=\mathbf M\,\mathrm dV\). We first add the scalar potentials of these dipoles. Our convention is \(\mathbf B=-\mu_0\nabla\Phi\) outside the sphere, with the potential tending to zero at infinity.</p>
+
+<p>The potential of one volume element at \(P\) is</p>
+\[
+\mathrm d\Phi =
+\frac{\mathbf M\cdot(\mathbf r-\mathbf s)}{4\pi D^3}\,\mathrm dV.
+\]
+
+<p>We can separate the geometry from the magnetization. Taking the gradient with respect to the observer’s position gives</p>
+\[
+\nabla_{\mathbf r}\frac{1}{D}=-\frac{\mathbf r-\mathbf s}{D^3}.
+\]
+
+<p>Since \(\mathbf M\) is constant and the observer lies outside the source, we can take the derivative after integrating over the sphere. We call the remaining geometric integral \(I(r)\).</p>
+\[
+\begin{aligned}
+I(r)&=\int_V \frac{\mathrm dV}{D},\\[4pt]
+\Phi(\mathbf r)&=-\frac{1}{4\pi}\mathbf M\cdot\nabla I(r).
+\end{aligned}
+\]
+
+<h2>3. Integrate over a spherical shell</h2>
+<p>For a shell of radius \(s\) and thickness \(\mathrm ds\), we choose the line from \(O\) to \(P\) as the polar axis. All points at the same angle \(\alpha\) form a ring at the same distance from the observer. Integrating around the ring gives a factor of \(2\pi\).</p>
+\[
+\mathrm dI=2\pi s^2\,\mathrm ds
+\int_0^\pi \frac{\sin\alpha}{D}\,\mathrm d\alpha
+\]
+
+<p>As we move from the near side of the shell to the far side, \(D\) increases from \(r-s\) to \(r+s\). Differentiating the law of cosines at fixed \(r\) and \(s\) gives \(D\,\mathrm dD=rs\sin\alpha\,\mathrm d\alpha\). Changing the integration variable from angle to distance gives</p>
+\[
+\begin{aligned}
+\int_0^\pi\frac{\sin\alpha}{D}\,\mathrm d\alpha
+&=\frac{1}{rs}\int_{r-s}^{r+s}\mathrm dD\\[4pt]
+&=\frac{(r+s)-(r-s)}{rs}\\[4pt]
+&=\frac{2}{r}.
+\end{aligned}
+\]
+
+<p>The shell radius has canceled out of the angular integral. Each shell contributes its volume \(4\pi s^2\,\mathrm ds\) divided by the distance to the center. Adding all the shells gives</p>
+\[
+I(r)=\frac{1}{r}\int_0^R4\pi s^2\,\mathrm ds
+=\frac{4\pi R^3}{3r}=\frac{V}{r}.
+\]
+
+<h2>4. Recover the magnetic field</h2>
+<p>Substituting \(I(r)=V/r\) into the potential and using \(\nabla(1/r)=-\mathbf r/r^3\), we obtain</p>
+\[
+\Phi(\mathbf r)=\frac{V\mathbf M\cdot\mathbf r}{4\pi r^3}.
+\]
+
+<p>This is the potential of a point dipole at the center with magnetic moment</p>
+\[
+\boxed{\mathbf m=V\mathbf M=\frac{4\pi R^3}{3}\mathbf M}.
+\]
+
+<p>To find the field, we differentiate the two factors in \((\mathbf m\cdot\mathbf r)r^{-3}\) using the product rule. The moment is constant, so</p>
+\[
+\begin{aligned}
+\nabla(\mathbf m\cdot\mathbf r)&=\mathbf m,\\
+\nabla r^{-3}&=-3\mathbf r/r^5.
+\end{aligned}
+\]
+<p>Multiplying the gradient of the potential by \(-\mu_0\) gives the familiar dipole field, where \(\hat{\mathbf r}=\mathbf r/r\) points from the center to the observer.</p>
+\[
+\mathbf B(\mathbf r)=\frac{\mu_0}{4\pi r^3}
+\left[3(\mathbf m\cdot\hat{\mathbf r})\hat{\mathbf r}-\mathbf m\right].
+\]
+<p><strong>The result is exact at every exterior point.</strong> We never assumed that the observer was far away. The step that requires \(r > R\) is the choice of \(r-s\) as the nearest distance for every shell. Inside the sphere, shells with \(s > r\) have a nearest distance of \(s-r\), and the exterior dipole formula no longer applies.</p>
+
+<h2>5. Reproduce the 20 nT profile</h2>
+<p>In the <a href="/portfolio/portfolio-1/magnetic-inversion/#equivalent-spheres">two-sphere example</a>, both centers lie 5 km below the surface. The spacecraft flies 20 km above it, so the vertical separation is \(z=25\) km. For an upward moment of magnitude \(m\) and horizontal distance \(x\) from the overhead crossing, \(r^2=x^2+z^2\). Taking the vertical component of the dipole field gives</p>
+\[
+B_z(x)=\frac{\mu_0 m}{4\pi}
+\frac{2z^2-x^2}{(x^2+z^2)^{5/2}}.
+\]
+<p>Directly overhead, \(x=0\) and \(B_z(0)=\mu_0 m/(2\pi z^3)\). Using a peak of \(20\times10^{-9}\) T and a separation of 25,000 m, we find</p>
+\[
+m=\frac{2\pi z^3 B_z(0)}{\mu_0}
+\approx 1.56\times10^{12}\ \mathrm{A\,m^2}.
+\]
+<p>We can now solve for \(M=3m/(4\pi R^3)\). A sphere of radius 2 km requires about 46.63 A/m. A sphere of radius 4 km has eight times the volume and requires only 5.83 A/m.</p>
+
+<figure>
+    <img src="/images/gravmagsphere/equivalent-spheres.svg" loading="lazy" alt="The predicted vertical fields of the 2 km and 4 km spheres coincide at every position along the track, with a peak of 20 nT directly overhead.">
+    <figcaption>Both models have the same magnetic moment and center. The entire profile coincides because radius and magnetization enter the field only through their product \(R^3\mathbf M\).</figcaption>
+</figure>
+
+<p>To distinguish these bodies, we would need an independent constraint on their size or magnetization. Even a second flight at a lower altitude would give identical predictions for the two models as long as the spacecraft remained outside both spheres.</p>
+<p><a href="/portfolio/portfolio-1/magnetic-inversion/#equivalent-spheres">Return to the nonuniqueness example</a></p>
+
+<h2>Reference</h2>
+<p>Blakely, R. J. (1995). <a href="https://doi.org/10.1017/CBO9780511549816.006">Magnetization</a>. In <i>Potential Theory in Gravity and Magnetic Applications</i>, chapter 5, section 5.4, pp. 93–94. Cambridge University Press.</p>
+</div>

@@ -3,17 +3,17 @@ title: "Electromagnetic Field Analysis and Modeling"
 excerpt: "I develop GravMagSphere to model planetary gravity and magnetic fields, estimate magnetic source properties from orbital observations, and map the field from spacecraft altitude to the surface.<br><img src='/images/reiner_gamma_maps.png' alt='Modeled magnetic field at Reiner Gamma at 18.7 km altitude and at the lunar surface.'>"
 collection: portfolio
 ---
-<h2>GravMagSphere</h2>
+<h2 id="gravmagsphere">GravMagSphere</h2>
 <p>
     I am developing <a href="https://github.com/lunarswirls/GravMagSphere">GravMagSphere</a> to investigate how the geometry, density and magnetization of subsurface bodies influence the gravity and magnetic fields measured by spacecraft. GravMagSphere is based on Dr. Dhananjay Ravat’s <code>moonsphere</code> program and consists of a set of Fortran solvers with a Python interface, <code>gravmagpy</code>.
 </p>
 
-<h3>Forward Modeling on a Sphere</h3>
+<h3><a href="/portfolio/portfolio-1/forward-modeling/">Forward Modeling on a Sphere</a></h3>
 <p>
-    GravMagSphere represent subsurface structures as blocks, polygonal bodies or layers on a sphere with a specified planetary radius. For a given geometry, it can vary density to predict gravity anomalies or magnetization to predict magnetic anomalies. GravMagSphere supports direct summation, Gauss–Legendre volume integration and spherical harmonic expansion.
+    GravMagSphere represents subsurface structures as blocks, polygonal bodies or layers on a sphere with a specified planetary radius. For a given geometry, it can vary density to predict gravity anomalies or magnetization to predict magnetic anomalies. GravMagSphere supports direct summation, Gauss–Legendre volume integration and spherical harmonic expansion.
 </p>
 
-<h3>Magnetic Inversion and Field Mapping</h3>
+<h3><a href="/portfolio/portfolio-1/magnetic-inversion/">Magnetic Inversion and Field Mapping</a></h3>
 <p>
     GravMagSphere calculates the magnetic field at each spacecraft position, accounting for variations in altitude along the orbit. It can fit the geometry and magnetization of individual bodies or estimate the magnetic moments of equivalent dipoles on a fixed grid. The equivalent dipoles let me map the field at different altitudes without assuming a unique geometry for the magnetized rock.
 </p>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 621" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#192d43" stroke-linejoin="round">
+<title>Two uniformly magnetized spheres with identical external fields</title>
+<rect width="620" height="621" fill="white"/>
+<path d="M70 277 L590 277" stroke="#99adbf" stroke-width="1.5" />
+<text x="60" y="283" text-anchor="end" >0</text>
+<path d="M70 227 L590 227" stroke="#dce4ec" stroke-width="1.5" />
+<text x="60" y="233" text-anchor="end" >5</text>
+<path d="M70 177 L590 177" stroke="#dce4ec" stroke-width="1.5" />
+<text x="60" y="183" text-anchor="end" >10</text>
+<path d="M70 127 L590 127" stroke="#dce4ec" stroke-width="1.5" />
+<text x="60" y="133" text-anchor="end" >15</text>
+<path d="M70 77 L590 77" stroke="#dce4ec" stroke-width="1.5" />
+<text x="60" y="83" text-anchor="end" >20</text>
+<text transform="translate(24 177) rotate(-90)" text-anchor="middle">Vertical field (nT)</text>
+<path d="M70 289 L70 295" stroke="#99adbf" stroke-width="1.5" />
+<text x="70" y="315" text-anchor="middle" >−80</text>
+<path d="M200 289 L200 295" stroke="#99adbf" stroke-width="1.5" />
+<text x="200" y="315" text-anchor="middle" >−40</text>
+<path d="M330 289 L330 295" stroke="#99adbf" stroke-width="1.5" />
+<text x="330" y="315" text-anchor="middle" >0</text>
+<path d="M460 289 L460 295" stroke="#99adbf" stroke-width="1.5" />
+<text x="460" y="315" text-anchor="middle" >40</text>
+<path d="M590 289 L590 295" stroke="#99adbf" stroke-width="1.5" />
+<text x="590" y="315" text-anchor="middle" >80</text>
+<text x="330" y="345" text-anchor="middle" >Along-track position (km)</text>
+<path d="M136 32 L180 32" stroke="#2057a5" stroke-width="4" />
+<text x="190" y="39" text-anchor="start" >Model A</text>
+<circle cx="369" cy="32" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<text x="389" y="39" text-anchor="start" >Model B</text>
+<polyline fill="none" stroke="#2057a5" stroke-width="3.6"  points="70,278.95 76.5,279.05 83,279.16 89.5,279.27 96,279.39 102.5,279.51 109,279.64 115.5,279.77 122,279.90 128.5,280.04 135,280.16 141.5,280.29 148,280.40 154.5,280.49 161,280.55 167.5,280.58 174,280.55 180.5,280.44 187,280.23 193.5,279.88 200,279.34 206.5,278.56 213,277.44 219.5,275.90 226,273.80 232.5,270.98 239,267.23 245.5,262.31 252,255.93 258.5,247.78 265,237.52 271.5,224.85 278,209.58 284.5,191.73 291,171.62 297.5,150.04 304,128.28 310.5,108.14 317,91.65 323.5,80.79 330,77.00 336.5,80.79 343,91.65 349.5,108.14 356,128.28 362.5,150.04 369,171.62 375.5,191.73 382,209.58 388.5,224.85 395,237.52 401.5,247.78 408,255.93 414.5,262.31 421,267.23 427.5,270.98 434,273.80 440.5,275.90 447,277.44 453.5,278.56 460,279.34 466.5,279.88 473,280.23 479.5,280.44 486,280.55 492.5,280.58 499,280.55 505.5,280.49 512,280.40 518.5,280.29 525,280.16 531.5,280.04 538,279.90 544.5,279.77 551,279.64 557.5,279.51 564,279.39 570.5,279.27 577,279.16 583.5,279.05 590,278.95"/>
+<circle cx="70" cy="278.95" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="102.5" cy="279.51" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="135" cy="280.16" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="167.5" cy="280.58" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="200" cy="279.34" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="232.5" cy="270.98" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="265" cy="237.52" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="297.5" cy="150.04" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="330" cy="77.00" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="362.5" cy="150.04" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="395" cy="237.52" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="427.5" cy="270.98" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="460" cy="279.34" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="492.5" cy="280.58" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="525" cy="280.16" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="557.5" cy="279.51" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<circle cx="590" cy="278.95" r="4.3" stroke="#bd470f" stroke-width="2.8" fill="white"/>
+<path d="M22 368 L598 368" stroke="#d7e1eb" stroke-width="1.5" />
+<text x="161" y="401" text-anchor="middle" font-weight="bold" fill="#2057a5">Model A</text>
+<rect x="27" y="423" width="268" height="144" fill="#edf2f6"/>
+<path d="M27 423 L295 423" stroke="#617084" stroke-width="2" />
+<circle cx="161" cy="493" r="28" fill="#2057a5" fill-opacity="0.28" stroke="#2057a5" stroke-width="2.5"/>
+<path d="M62 423 L62 493" stroke="#617084" stroke-width="1.5" />
+<path d="M56 493 L161 493" stroke="#617084" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="55" y="464" text-anchor="middle" transform="rotate(-90 55 464)" font-size="17">5 km</text>
+<path d="M161 493 L161 475" stroke="#2057a5" stroke-width="3" />
+<path d="M155 478 l6 -10 6 10Z" fill="#2057a5"/>
+<circle cx="161" cy="493" r="3" fill="#2057a5"/>
+<text x="161" y="599" text-anchor="middle" >Radius 2 km, M</text>
+<text x="459" y="401" text-anchor="middle" font-weight="bold" fill="#bd470f">Model B</text>
+<rect x="325" y="423" width="268" height="144" fill="#edf2f6"/>
+<path d="M325 423 L593 423" stroke="#617084" stroke-width="2" />
+<circle cx="459" cy="493" r="56" fill="#bd470f" fill-opacity="0.12" stroke="#bd470f" stroke-width="2.5"/>
+<path d="M360 423 L360 493" stroke="#617084" stroke-width="1.5" />
+<path d="M354 493 L459 493" stroke="#617084" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="353" y="464" text-anchor="middle" transform="rotate(-90 353 464)" font-size="17">5 km</text>
+<path d="M459 493 L459 475" stroke="#bd470f" stroke-width="3" />
+<path d="M453 478 l6 -10 6 10Z" fill="#bd470f"/>
+<circle cx="459" cy="493" r="3" fill="#bd470f"/>
+<text x="459" y="599" text-anchor="middle" >Radius 4 km, M/8</text>
+</svg>

@@ -1,0 +1,68 @@
+---
+title: "Magnetic Inversion and Field Mapping"
+permalink: /portfolio/portfolio-1/magnetic-inversion/
+excerpt: "How orbital measurements constrain the magnetic field at Reiner Gamma and why different sources can produce the same observations."
+---
+<p class="small"><a href="/portfolio/portfolio-1/#gravmagsphere">Back to GravMagSphere</a></p>
+
+<p>A <a href="/posts/mag-family-tree/">magnetometer</a> records the combined field of all the sources around it. Which distributions of magnetized rock could explain those measurements? In a magnetic inversion, we use a <a href="/portfolio/portfolio-1/forward-modeling/">forward model</a> to predict the observations and adjust the source parameters to fit them.</p>
+
+<div class="gravmag-intro">
+    <div>
+        <p>One way to map a crustal field is to place a layer of magnetic dipoles beneath the surface. We fix their positions and estimate the strength and direction of each magnetic moment from the spacecraft measurements.</p>
+        <p>These are called <strong>equivalent sources</strong>. They represent the field produced by the crust. Once we have estimated their moments, we can calculate the field between spacecraft tracks or at a different altitude.</p>
+    </div>
+    <figure>
+        <img src="/images/gravmagsphere/dipoles.png" alt="Dipoles at fixed positions beneath a spherical surface contribute to the field at several spacecraft locations shown as brown diamonds.">
+        <figcaption>The blue arrows represent the moments to be estimated. Each dipole contributes to the field at every observation point.</figcaption>
+    </figure>
+</div>
+
+<h2>An inversion by hand</h2>
+<p>Suppose we measure one field component at two locations. One unit of source A produces 2 nT at the first location and 1 nT at the second. One unit of source B produces 1 nT at the first location and 2 nT at the second. What strengths <i>a</i> and <i>b</i> would give readings of 8 and 7 nT?</p>
+
+<table class="gravmag-readings">
+    <thead><tr><th scope="col">Location</th><th scope="col">Predicted field (nT)</th><th scope="col">Observed field (nT)</th></tr></thead>
+    <tbody>
+        <tr><th scope="row">1</th><td>2<i>a</i> + <i>b</i></td><td>8</td></tr>
+        <tr><th scope="row">2</th><td><i>a</i> + 2<i>b</i></td><td>7</td></tr>
+    </tbody>
+</table>
+
+<p>Subtracting half the first equation from the second gives 1.5<i>b</i> = 3. So <i>b</i> = 2 and <i>a</i> = 3. This solution is unique as long as we allow only these two sources with these fixed responses.</p>
+
+<p>Now allow a third source that contributes 3 nT at both locations. Reducing A and B by one unit each gives the same readings. At the first location we get 2 × 2 + 1 + 3 = 8 nT, and at the second we get 2 + 2 × 1 + 3 = 7 nT.</p>
+
+<h2 id="equivalent-spheres">Can two bodies produce the same field everywhere above the surface?</h2>
+<p>Yes. Consider two possible models of a buried rock body. Both are uniformly magnetized upward and centered 5 km below the surface. One has twice the radius of the other.</p>
+
+<figure>
+    <img src="/images/gravmagsphere/equivalent-spheres.svg" alt="A sphere of radius 2 km and magnetization M and a sphere of radius 4 km and magnetization M divided by eight give identical vertical field profiles peaking at 20 nT.">
+    <figcaption>At 20 km altitude, the two models predict the same 20 nT peak and the same field everywhere along the track. The arrows show the direction of magnetization. In these synthetic models, <i>M</i> is approximately 46.63 A/m and <i>M</i>/8 is 5.83 A/m.</figcaption>
+</figure>
+
+<p>Outside a <a href="/portfolio/portfolio-1/magnetic-inversion/uniformly-magnetized-sphere/">uniformly magnetized sphere</a>, the field is exactly that of a dipole at its center. The magnetic moment is the magnetization multiplied by the volume. Doubling the radius increases the volume eightfold, so reducing the magnetization to one eighth preserves the moment. Even a perfect measurement of all three field components at any number of altitudes above the surface would leave these models indistinguishable.</p>
+
+<h2>Occam’s inversion</h2>
+<p>When many models fit the observations, how do we choose one? <a href="https://doi.org/10.1190/1.1442303">Constable, Parker and Constable (1987)</a> developed Occam’s inversion for electromagnetic sounding. It seeks the smoothest model that fits the data to a specified tolerance based on the measurement uncertainties.</p>
+
+<p>For example, we could measure roughness by summing the squared differences in magnetization between neighboring cells. If a gradual change fits the observations within their uncertainties, the data give us little reason to introduce a sharp boundary. A smooth solution tells us how little spatial variation the observations require under those assumptions. The actual rock could still have a sharp boundary.</p>
+
+<h2>Mapping Reiner Gamma</h2>
+<p>For the lunar swirl Reiner Gamma, we used a different constraint. We placed dipoles 10 km apart on a spherical grid 5 km below the surface and described their moments with a small number of spatial patterns. This <strong>sparse fit</strong> favors solutions in which a few patterns account for most of the signal.</p>
+
+<p>We fitted <i>Lunar Prospector</i> field vectors and their changes along each pass, allowing the external field to vary linearly with time. For example, if a component rises from 12 to 15 nT, a constant background of 4 nT shifts the readings to 16 and 19 nT. The difference remains 3 nT. A changing background can still affect that difference.</p>
+
+<figure>
+    <a href="/images/reiner_gamma_maps.png">
+        <img src="/images/reiner_gamma_maps.png" loading="lazy" alt="Maps of the radial, southward and eastward components and total field strength at 18.7 km and the surface. The main peak near 302°E, 7°N and a weaker peak to the northeast become more localized at the surface.">
+    </a>
+    <figcaption>The same fitted sources evaluated at 18.7 km altitude (top) and at the lunar surface (bottom). From left to right, the maps show the radial, southward and eastward components and the field magnitude. Each component was smoothed with a Gaussian filter (σ = 3 km) before calculating the magnitude. Color scales differ between panels.</figcaption>
+</figure>
+
+<p>Why is the surface prediction more uncertain? In a local flat approximation, a sinusoidal field with wavelength <i>λ</i> retains a fraction exp(−2π<i>h</i>/<i>λ</i>) of its surface amplitude at altitude <i>h</i>. At 18.7 km, about 56% of a 200 km signal remains, compared with only 2% of a 30 km signal. The orbital data therefore constrain the broad anomaly better than the sharp peaks in the surface map. Surface measurements could test those predicted gradients.</p>
+
+<p><a href="/images/reiner_gamma_full_50nt_3d.html">Explore the modeled 50 nT surface at Reiner Gamma in 3D</a></p>
+
+<h2>Reference</h2>
+<p>Constable, S. C., Parker, R. L., and Constable, C. G. (1987). <a href="https://doi.org/10.1190/1.1442303">Occam’s inversion: A practical algorithm for generating smooth models from electromagnetic sounding data.</a> <i>Geophysics</i>, 52(3), 289–300. DOI 10.1190/1.1442303.</p>

@@ -1,0 +1,40 @@
+---
+title: "Forward Modeling on a Sphere"
+permalink: /portfolio/portfolio-1/forward-modeling/
+excerpt: "How the size, position and magnetization of a buried body affect the field a spacecraft measures."
+---
+<p class="small"><a href="/portfolio/portfolio-1/#gravmagsphere">Back to GravMagSphere</a></p>
+
+<p>What would a spacecraft measure as it flew over a magnetized body in the lunar crust? In a forward model, we specify the shape, depth and magnetization of the rock and calculate the magnetic field along the orbit.</p>
+
+<div class="gravmag-intro">
+    <div>
+        <p>In <a href="https://github.com/lunarswirls/GravMagSphere">GravMagSphere</a>, we describe the body by its latitude, longitude and distance from the center of the Moon. A layer at constant depth follows the curvature of the Moon. Even the direction we call “up” changes along the orbit.</p>
+        <p>To calculate the field of a volume of rock, we divide it into small parts. Each contributes a field vector at the spacecraft. Adding those vectors gives the predicted field. The same geometry can be used to calculate a gravity anomaly by specifying the density contrast with the surrounding crust.</p>
+    </div>
+    <figure>
+        <img src="/images/gravmagsphere/volume.png" alt="A curved block inside a sphere contains blue integration points. A brown line joins one point to a spacecraft above the surface.">
+        <figcaption>Each blue point represents part of the rock volume. The brown arrow gives the distance and direction from that point to the spacecraft.</figcaption>
+    </figure>
+</div>
+
+<h2>How much does altitude matter?</h2>
+<p>Consider a single magnetic dipole, a compact source whose magnetic moment sets its strength and direction. Place it 5 km below the surface with its moment pointing straight up. For this short crossing, approximate the flight path as a straight line over a flat surface.</p>
+
+<figure>
+    <img src="/images/gravmagsphere/altitude.svg" alt="The vertical field peaks directly over the dipole at 20, 7.29 and 2.5 nT for altitudes of 20, 30 and 45 km, respectively. Higher passes show a broader peak.">
+    <figcaption>Three passes over the same dipole. Zero on the horizontal axis marks the overhead crossing. The vertical component is positive upward and is measured in nanoteslas (nT).</figcaption>
+</figure>
+
+<p>Directly above the dipole, the field varies as 1/<i>r</i><sup>3</sup>, where <i>r</i> is the distance from the dipole to the spacecraft. Raising the orbit from 20 to 45 km doubles that distance from 25 to 50 km. The peak falls from 20 to 2.5 nT, one eighth of its original value. A low pass gives a much clearer indication of where the source lies.</p>
+
+<h2>What happens when two sources overlap?</h2>
+<p>Now place two upward-pointing dipoles 40 km apart at the same depth. Give dipole B 60% of the magnetic moment of dipole A. At each position along a pass at 20 km altitude, the magnetometer measures the combined field.</p>
+
+<figure>
+    <img src="/images/gravmagsphere/superposition.svg" alt="Dipole A peaks at minus 20 km and dipole B at plus 20 km. Their sum has two peaks and a field of 6.32 nT at the midpoint.">
+    <figcaption>At the midpoint, A contributes 3.95 nT and B contributes 2.37 nT. Directly over A, the vertical field from B points downward, reducing the combined peak slightly.</figcaption>
+</figure>
+
+<p>These contributions add component by component. Adding their magnitudes would miss the cancellation. If all we had was the combined profile, could we work out which sources produced it?</p>
+<p><a href="/portfolio/portfolio-1/magnetic-inversion/">Magnetic Inversion and Field Mapping</a></p>
